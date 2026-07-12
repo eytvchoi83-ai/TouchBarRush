@@ -1,5 +1,7 @@
 # 터치바 타자게임 (TouchBarRush)
 
+**한국어** · [English](README.en.md)
+
 한컴타자연습의 산성비 감성을 터치바 가로 스트립으로 옮긴 단어 타자 게임.
 
 ![단어 러시](docs/screenshot-rush.png)
